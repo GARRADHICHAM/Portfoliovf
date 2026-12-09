@@ -10,9 +10,9 @@ const experiences = [
     id: 0,
     title: "Ingénieur Data & IA",
     company: "CMQ e-ICC — Université Côte d'Azur, Campus Cannes",
-    type: "Stage M2",
-    date: "Avr 2026 – Sep 2026",
-    status: "current",
+    type: "Alternance",
+    date: "Sep 2025 – Sep 2026",
+    status: "completed",
     bullets: [
       "Conception d'un pipeline ETL end-to-end intégrant extraction open data, scraping web et déduplication sémantique NLP pour structurer les compétences, formations, établissements et métiers ICC en région PACA",
       "Modélisation et déploiement d'une base MySQL relationnelle alimentée par un pipeline de mise à jour annuel automatisé",
@@ -27,7 +27,7 @@ const experiences = [
     title: "Data Scientist Freelance",
     company: "SoonGO, Paris",
     type: "Freelance",
-    date: "Jan 2026 – Mar 2026",
+    date: "Nov 2025 – Mar 2026",
     status: "completed",
     bullets: [
       "Conception et livraison en autonomie de deux pipelines ML end-to-end : scoring d'éligibilité à l'électrification de flotte de véhicules et estimation des coûts de location",
@@ -53,7 +53,7 @@ const experiences = [
     title: "Data Scientist",
     company: "HPS — Hightech Payment Systems, Casablanca, Maroc",
     type: "Stage",
-    date: "Mar 2023 – Juil 2023",
+    date: "Avr 2023 – Juil 2023",
     status: "completed",
     bullets: [
       "Développement de modèles ML (Scikit-learn) pour la détection d'anomalies et de fraudes financières sur datasets transactionnels",
